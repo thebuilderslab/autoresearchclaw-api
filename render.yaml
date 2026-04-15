@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: autoresearchclaw-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: RESEARCH_API_KEY
+        sync: false
